@@ -1,7 +1,8 @@
 Uploaded notes from the meeting on 23.05.2022
 
 ### What as a team would we like to start doing?
-We actually don't want to start doing something new. Since it was our first sprint we need to consolidate our workflow, which is new to everybody
+We actually don't want to start doing something new. Since it was our first sprint we need to consolidate our workflow, which is new to everybody.
+We also want to introduce unit testing to our workflow.
 
 ### What as a team should we stop doing?
 We didn't find any behaviour that harmed our productivity, so currently we don't want to stop anything that we are doing.
